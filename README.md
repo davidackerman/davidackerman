@@ -1,3 +1,5 @@
-[![Screenshot of davidackerman.github.io](site.png)](https://davidackerman.github.io)
+### Hi, I'm David
 
-[davidackerman.github.io](https://davidackerman.github.io)
+Scientific software engineer at HHMI Janelia Research Campus: tools for large 3D images, and agents and LLMs for science.
+
+More at **[davidackerman.github.io](https://davidackerman.github.io)**
